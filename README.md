@@ -134,35 +134,28 @@ Projetos desenvolvidos para empresas, soluções digitais e ferramentas operacio
 
 <div align="center">
 
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Magnolima90&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"
-    alt="Estatísticas do GitHub">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Magnolima90&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub">
 
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Magnolima90&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br"
-    alt="Linguagens mais utilizadas">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Magnolima90&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais utilizadas">
 
-</div>
+  <br><br>
 
-<br>
+  <img width="85%" src="https://streak-stats.demolab.com?user=Magnolima90&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
 
-<div align="center">
+  <br><br>
 
-  <img width="85%"
-    src="https://streak-stats.demolab.com?user=Magnolima90&theme=tokyonight&hide_border=true&locale=pt_BR"
-    alt="Sequência de contribuições">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Magnolima90&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Troféus do GitHub">
 
 </div>
 
-<br>
+---
 
-<div align="center">
+<p align="center">
+  🚀 <strong>Aprendizado contínuo, desenvolvimento e evolução tecnológica.</strong>
+</p>
 
-  <img src="https://github-profile-trophy.vercel.app/?username=Magnolima90&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6"
-    width="100%"
-    alt="Troféus do GitHub">
 
-</div>
+
 
 ---
 
