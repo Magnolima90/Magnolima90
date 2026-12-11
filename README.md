@@ -1,18 +1,34 @@
-# 👨‍💻 Magno Lima Moura
 
 <div align="center">
-  <img src="0befb534-a2bb-4fb0-b4ca-21ee594587c2.jpg"
-       width="170"
+
+  <img src="./0befb534-a2bb-4fb0-b4ca-21ee594587c2.jpg"
+       width="180"
        alt="Magno Lima Moura">
 
   <h1>Magno Lima Moura</h1>
+
+  <h3>Tecnologia, Infraestrutura, Segurança e Desenvolvimento</h3>
+
+  <p>
+    <strong>Técnico de TI | Infraestrutura de Redes | CFTV & Edge AI | Desenvolvedor Web</strong>
+  </p>
+
+  📍 Fortaleza – CE, Brasil
+
+  <br>
+
+  <a href="https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+
+  <a href="https://github.com/Magnolima90">
+    <img src="https://img.shields.io/badge/GitHub-Seguir-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+
 </div>
 
-### Tecnologia, Infraestrutura, Segurança e Desenvolvimento
+---
 
-**Técnico de TI | Infraestrutura de Redes | CFTV & Edge AI | Desenvolvedor Web**
-
-📍 Fortaleza – CE, Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/)
 [![GitHub](https://img.shields.io/badge/GitHub-Seguir-181717?style=for-the-badge&logo=github)](https://github.com/Magnolima90)
