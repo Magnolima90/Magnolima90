@@ -83,7 +83,7 @@ Projetos desenvolvidos para empresas, soluções digitais e ferramentas operacio
 
 | Projeto | Descrição | Demonstração |
 |---|---|---|
-| 📊 Dashboard de Eventos | Painel de monitoramento, acompanhamento de eventos e indicadores operacionais. | [Acessar](https://dashboarddeeventos.netlify.app/) |
+| 📊 Dashboard de Eventos | Painel de monitoramento, acompanhamento de eventos e indicadores operacionais. 
 | ⚡ TS Elétrica | Site institucional para empresa de engenharia elétrica, com foco em apresentação e SEO. | [Acessar](https://tseletricafortaleza.com.br/) |
 | 💇 Studio Lina | Site para salão de beleza e estética, com identidade visual e apresentação de serviços. | [Acessar](https://studio-lina.vercel.app/) |
 | 🚗 Messejana Pneus | Projeto web para apresentação de serviços automotivos. | [GitHub](https://github.com/Magnolima90/Messejana_Pneus) |
