@@ -112,6 +112,7 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 | Projeto | O que é | Tecnologias | Acesso |
 |---|---|---|---|
 | 🍇 **Leão de Judá Açaí** | Site de delivery de açaí com cardápio e pedidos pelo WhatsApp. | HTML · CSS · JavaScript · Vercel | [Site](https://leaodejudaacai.vercel.app/) |
+| 📊 **Dashboard de Eventos (demo)** | Painel de central de monitoramento 24h: mapa operacional, O.S., CFTV e temperaturas. Dados fictícios. | HTML · CSS · JavaScript · Leaflet | [Código](https://github.com/Magnolima90/dashboard-eventos-demo) |
 | 🌸 **Marcela Lima Epilação** | Site de epilação e beleza em Fortaleza, com agendamento pelo WhatsApp. | HTML · CSS · JavaScript · Vercel | [Site](https://marcela-epila-o.vercel.app/) |
 | ⚡ **TS Elétrica** | Site institucional de engenharia elétrica, com foco em SEO. | HTML · CSS · JavaScript | [Site](https://tseletricafortaleza.com.br/) |
 | 💇 **Studio Lina** | Site comercial para salão de beleza e estética. | HTML · CSS · Vercel | [Site](https://studio-lina.vercel.app/) |
