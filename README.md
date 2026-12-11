@@ -114,9 +114,9 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 | 🍇 **Leão de Judá Açaí** | Site de delivery de açaí com cardápio e pedidos pelo WhatsApp. | HTML · CSS · JavaScript · Vercel | [Site](https://leaodejudaacai.vercel.app/) |
 | ⚡ **TS Elétrica** | Site institucional de engenharia elétrica, com foco em SEO. | HTML · CSS · JavaScript | [Site](https://tseletricafortaleza.com.br/) |
 | 💇 **Studio Lina** | Site comercial para salão de beleza e estética. | HTML · CSS · Vercel | [Site](https://studio-lina.vercel.app/) |
-| 🚗 **Messejana Pneus** | Site de apresentação de serviços automotivos. | HTML · CSS · JavaScript | [Código](https://github.com/Magnolima90/Messejana_Pneus) |
-| 🌐 **Thaynna-Lima** | Site comercial e apresentação de serviços. | HTML · CSS · JavaScript | [Código](https://github.com/Magnolima90/Thaynna-Lima) |
-| 🧹 **Máximo Limpeza** | Site institucional para empresa de limpeza. | HTML · CSS · JavaScript | [Código](https://github.com/Magnolima90/maximo-limpeza) |
+| 🚗 **Messejana Pneus** | Site de loja de pneus novos, importados e remold em Fortaleza. | HTML · CSS · JavaScript | [Site](https://atilapneus.netlify.app/) · [Código](https://github.com/Magnolima90/Messejana_Pneus) |
+| ✨ **Thaynna Lima** | Site de lash design: extensão de cílios, lábios e sobrancelhas. | HTML · CSS · JavaScript | [Site](https://thaylashdesign.netlify.app/) · [Código](https://github.com/Magnolima90/Thaynna-Lima) |
+| 🧹 **Máximo Limpeza** | Site de serviços de limpeza de caixa d'água em Fortaleza. | HTML · CSS · JavaScript | [Site](https://maximo-limpeza.vercel.app/) · [Código](https://github.com/Magnolima90/maximo-limpeza) |
 
 <details>
 <summary><b>⚙️ Outros projetos e estudos</b></summary>
