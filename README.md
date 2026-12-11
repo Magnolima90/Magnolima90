@@ -133,8 +133,7 @@ Projetos desenvolvidos para empresas, soluções digitais e ferramentas operacio
 </p>
 
 <div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Magnolima90&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Magnolima90&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub">
 
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Magnolima90&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais utilizadas">
 
@@ -145,8 +144,8 @@ Projetos desenvolvidos para empresas, soluções digitais e ferramentas operacio
   <br><br>
 
   <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Magnolima90&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Troféus do GitHub">
-
 </div>
+
 
 ---
 
