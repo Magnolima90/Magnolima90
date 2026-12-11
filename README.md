@@ -1,6 +1,12 @@
 # 👨‍💻 Magno Lima Moura
 
 <div align="center">
+  <img src="0befb534-a2bb-4fb0-b4ca-21ee594587c2.jpg"
+       width="170"
+       alt="Magno Lima Moura">
+
+  <h1>Magno Lima Moura</h1>
+</div>
 
 ### Tecnologia, Infraestrutura, Segurança e Desenvolvimento
 
