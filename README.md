@@ -12,7 +12,6 @@
 
 <a href="https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Magnolima90?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://dashboarddeeventos.netlify.app/"><img alt="Dashboard de Eventos" src="https://img.shields.io/badge/Dashboard-Ver%20projeto-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
 
 </div>
 
@@ -112,7 +111,6 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 
 | Projeto | O que é | Tecnologias | Acesso |
 |---|---|---|---|
-| 📊 **Dashboard de Eventos** | Painel de monitoramento de eventos e indicadores operacionais. | HTML · CSS · JavaScript | [Demonstração](https://dashboarddeeventos.netlify.app/) |
 | ⚡ **TS Elétrica** | Site institucional de engenharia elétrica, com foco em SEO. | HTML · CSS · JavaScript | [Site](https://tseletricafortaleza.com.br/) |
 | 💇 **Studio Lina** | Site comercial para salão de beleza e estética. | HTML · CSS · Vercel | [Site](https://studio-lina.vercel.app/) |
 | 🚗 **Messejana Pneus** | Site de apresentação de serviços automotivos. | HTML · CSS · JavaScript | [Código](https://github.com/Magnolima90/Messejana_Pneus) |
