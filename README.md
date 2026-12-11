@@ -1,95 +1,147 @@
-<h1 align="center">Olá, eu sou o Magno Lima Moura 👋</h1>
-<p align="center">
-  <b>Técnico de TI | Infraestrutura de Redes | CFTV & Edge AI | Desenvolvimento Web</b><br>
-  📍 Fortaleza, CE – Brasil
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:SEU_EMAIL_AQUI"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="https://wa.me/5585SEUNUMERO"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-</p>
+<div align="center">
+
+# 👨‍💻 Magno Lima Moura
+
+### Tecnologia, Infraestrutura, Segurança e Desenvolvimento
+
+**Técnico de TI | Infraestrutura de Redes | CFTV & Edge AI | Desenvolvedor Web**
+
+📍 Fortaleza – CE, Brasil
+
+<a href="https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/">
+  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:SEU_EMAIL">
+  <img src="https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://wa.me/5585SEUNUMERO">
+  <img src="https://img.shields.io/badge/WhatsApp-Contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
 ## 🚀 Sobre mim
 
-- 🛡️ Técnico de Informática em uma central de monitoramento **24/7**, atuando com **CFTV, conectividade de rede e suporte a operações de campo** em diversas obras e clientes no Ceará.
-- 🎥 Especialista em **videomonitoramento inteligente com Edge AI Dahua**: configuração de câmeras, análise de vídeo e tratamento de metadados.
-- 💻 Desenvolvo **sites, aplicações web, dashboards e automações** para empresas como serviço próprio.
-- 🎓 Cursando **Redes de Computadores** na Estácio.
-- 🔐 Em constante estudo de **cibersegurança**.
-- 🚁 Piloto de drone certificado pela **ANAC**.
+Sou profissional de Tecnologia da Informação, com experiência em infraestrutura de redes, videomonitoramento, conectividade e suporte técnico a operações de campo.
+
+Atuo em ambiente de monitoramento 24 horas, trabalhando com soluções de CFTV, equipamentos Dahua, inteligência artificial aplicada à análise de vídeo (Edge AI) e infraestrutura de comunicação.
+
+Também desenvolvo soluções digitais, sites institucionais, sistemas web, dashboards e automações, buscando transformar necessidades operacionais em soluções tecnológicas eficientes.
+
+🎓 Cursando Redes de Computadores – Estácio.
+
+🔐 Em constante evolução na área de Cibersegurança.
+
+🚁 Piloto de drone certificado pela ANAC.
 
 ---
 
 ## 🛠️ Áreas de atuação
 
-| Infraestrutura & Segurança | Desenvolvimento | Dados & Automação |
+| Infraestrutura e Segurança | Desenvolvimento Web | Dados e Automação |
 |---|---|---|
-| Redes de computadores | Sites e landing pages | Dashboards (Power BI / HTML) |
-| CFTV e segurança eletrônica | Aplicações web em React | Automação com Python |
-| Edge AI / análise de vídeo (Dahua) | Catálogos e lojas com WhatsApp | Geração automática de relatórios |
-| Suporte e infraestrutura de TI | SEO e performance | Tratamento de dados (Excel) |
+| Redes de computadores | HTML, CSS e JavaScript | Python |
+| CFTV e videomonitoramento | React | Power BI |
+| Sistemas Dahua e Edge AI | Sites institucionais | Excel |
+| Infraestrutura de TI | Sistemas web | Dashboards |
+| Conectividade e redes | SEO e performance | Relatórios automatizados |
+| Monitoramento 24/7 | Integrações com WhatsApp | Automação de processos |
 
 ---
 
-## 💡 Tecnologias e ferramentas
+## 💻 Tecnologias e ferramentas
+
+**Desenvolvimento**
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,python" />
 </p>
 
----
+**Infraestrutura e sistemas**
 
-## 🏅 Certificações e cursos
+<p>
+<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode" />
+</p>
 
-- 🎥 **Dahua** — DHSA, DHSP e Pre-Sales
-- 🔐 **Hackers do Bem** — Cibersegurança (Nivelamento e Básico)
-- 📊 **Power BI** — Básico
-- 🚁 **ANAC** — Piloto de drone
-- 🎓 **Redes de Computadores** — Estácio *(em andamento)*
+**Plataformas e ferramentas**
+
+<p>
+<img src="https://img.shields.io/badge/Dahua-CFTV%20e%20Edge%20AI-CC0000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Power%20BI-An%C3%A1lise%20de%20dados-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Netlify-Deploy-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</p>
 
 ---
 
 ## 📂 Projetos em destaque
 
-| Projeto | Descrição |
-|---|---|
-| 💇 [Studio Lina](https://studio-lina.vercel.app) | Site para salão de beleza e estética em Fortaleza |
-| ⚡ [TS Elétrica](https://tseletricafortaleza.com.br) | Site institucional com foco em SEO para empresa de engenharia elétrica |
-| 🛒 Catálogo para mercadinho | Catálogo online com carrinho e pedido enviado direto pelo WhatsApp |
-| 📱 Painel MDM | Plataforma de gerenciamento de dispositivos *(em desenvolvimento)* |
-| 📊 Dashboards operacionais | Painéis de eventos e indicadores para central de monitoramento |
-| 📝 Relatórios automatizados | Scripts em Python que geram relatórios de campo em .docx |
+Projetos desenvolvidos nas áreas de tecnologia, automação e soluções digitais.
+
+| Projeto | Descrição | Acesso |
+|---|---|---|
+| 💇 Studio Lina | Site institucional para salão de beleza e estética. | [Acessar](https://studio-lina.vercel.app) |
+| ⚡ TS Elétrica | Site institucional com otimização para SEO. | [Acessar](https://tseletricafortaleza.com.br) |
+| 📊 Dashboard de Eventos | Painel de acompanhamento e visualização de eventos. | [Acessar](https://dashboarddeeventos.netlify.app/) |
+| 🛒 Catálogo Digital | Catálogo de produtos com integração ao WhatsApp. | Em desenvolvimento |
+| 📱 Painel MDM | Gerenciamento de dispositivos móveis. | Em desenvolvimento |
+| 📝 Relatórios Automatizados | Automação de relatórios operacionais utilizando Python. | Projeto próprio |
 
 ---
 
-## 📈 Estatísticas
+## 🏅 Certificações e formação
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Magnolima90&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Magnolima90&layout=compact&theme=tokyonight&locale=pt-br" alt="Linguagens">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Magnolima90&theme=tokyonight&locale=pt_BR" alt="Sequência de contribuições">
-</p>
+- 🎥 **Dahua:** DHSA, DHSP e Pre-Sales.
+- 🔐 **Hackers do Bem:** Nivelamento e Básico em Cibersegurança.
+- 📊 **Power BI:** Básico.
+- 🚁 **ANAC:** Piloto de drone certificado.
+- 🎓 **Estácio:** Redes de Computadores (em andamento).
 
 ---
 
-<p align="center">
-  💬 <b>Precisa de um site, sistema ou solução em TI?</b> Fale comigo pelo LinkedIn ou WhatsApp!
-</p>
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Magnolima90&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Magnolima90&layout=compact&theme=tokyonight&locale=pt-br"/>
+
+<br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Magnolima90&theme=tokyonight&locale=pt_BR"/>
+
+</div>
+
+---
+
+## 🎯 Objetivos profissionais
+
+- Aprofundar conhecimentos em infraestrutura de redes.
+- Evoluir em Cibersegurança e Segurança da Informação.
+- Desenvolver sistemas e aplicações web.
+- Explorar inteligência artificial aplicada ao videomonitoramento.
+- Criar soluções tecnológicas para automação de processos.
+
+---
+
+<div align="center">
+
+### 💬 Vamos construir soluções tecnológicas?
+
+**Tecnologia, inovação e desenvolvimento contínuo.**
+
+Entre em contato pelo LinkedIn!
+
+<a href="https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/">
+  <img src="https://img.shields.io/badge/MEU_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br><br>
+
+⭐ Obrigado por visitar meu perfil!
+
+</div>
