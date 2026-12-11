@@ -136,6 +136,19 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 
 ---
 
+## 💼 Serviços
+
+| | Serviço | Para quem |
+|---|---|---|
+| 🌐 | **Sites institucionais e comerciais** | Empresas que precisam aparecer bem no Google e passar credibilidade. |
+| 📊 | **Dashboards e sistemas web** | Operações que precisam acompanhar indicadores e eventos em tempo real. |
+| 🐍 | **Automação de processos** | Equipes que perdem tempo com relatórios e tarefas repetitivas. |
+| 🎥 | **Infraestrutura, redes e CFTV** | Projetos de videomonitoramento, conectividade e segurança eletrônica. |
+
+📩 Para orçamentos, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/).
+
+---
+
 ## 🏅 Formação e certificações
 
 **🎓 Formação**
@@ -169,6 +182,8 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
   <img alt="Gráfico de contribuições animado" src="./profile/snake.svg" />
 </picture>
 
+<sub>Atualizado automaticamente todos os dias via GitHub Actions.</sub>
+
 </div>
 
 ---
@@ -183,6 +198,7 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 - [x] Reorganizar a apresentação profissional e o README
 - [x] Corrigir links e estruturar a seção de projetos
 - [x] Gerar estatísticas do GitHub de forma automática e estável
+- [x] Criar a seção de serviços
 
 **🔧 Fase 2 — Projetos**
 - [ ] Fixar os seis principais projetos no perfil
@@ -191,7 +207,7 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 - [ ] Criar versões demonstrativas de dashboards e ferramentas operacionais (sem dados reais)
 
 **🚀 Fase 3 — Portfólio**
-- [ ] Site próprio de portfólio com seção de serviços
+- [ ] Site próprio de portfólio
 - [ ] Canal profissional para contato e orçamentos
 - [ ] Depoimentos de clientes, com autorização
 - [ ] Versão em inglês
