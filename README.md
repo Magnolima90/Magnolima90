@@ -29,15 +29,6 @@
 
 ---
 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/)
-[![GitHub](https://img.shields.io/badge/GitHub-Seguir-181717?style=for-the-badge&logo=github)](https://github.com/Magnolima90)
-[![Portfólio](https://img.shields.io/badge/Portfólio-Projetos-00C7B7?style=for-the-badge&logo=netlify)](https://dashboarddeeventos.netlify.app/)
-
-</div>
-
----
-
 ## 🚀 Sobre mim
 
 Sou profissional de Tecnologia da Informação, com experiência em infraestrutura de redes, videomonitoramento, conectividade e suporte técnico a operações de campo.
