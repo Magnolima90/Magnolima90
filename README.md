@@ -10,7 +10,7 @@
 
 📍 Fortaleza – CE, Brasil 🇧🇷
 
-<a href="https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/magno-lima-moura/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Magnolima90?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
@@ -28,9 +28,9 @@ Meu objetivo é unir **infraestrutura, segurança e desenvolvimento** para trans
 ### ⚡ Agora
 
 - 🔭 Trabalhando em dashboards operacionais e automações para monitoramento.
-- 🌱 Estudando **Redes de Computadores** (Estácio), **Fortinet NSE 3** e **Google Cybersecurity**.
+- 🌱 Estudando **Redes de Computadores** (Estácio), **Fortinet NSE 1–4 concluídos** e **Google Cybersecurity**.
 - 💼 Aberto a projetos de **sites, sistemas web, dashboards e infraestrutura/CFTV**.
-- 📫 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/).
+- 📫 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/magno-lima-moura/).
 
 ---
 
@@ -117,9 +117,11 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 | 🌸 **Marcela Lima Epilação** | Site de epilação e beleza em Fortaleza, com agendamento pelo WhatsApp. | HTML · CSS · JavaScript · Vercel | [Site](https://marcela-epila-o.vercel.app/) |
 | ⚡ **TS Elétrica** | Site institucional de engenharia elétrica, com foco em SEO. | HTML · CSS · JavaScript | [Site](https://tseletricafortaleza.com.br/) |
 | 💇 **Studio Lina** | Site comercial para salão de beleza e estética. | HTML · CSS · Vercel | [Site](https://studio-lina.vercel.app/) |
-| 🚗 **Messejana Pneus** | Site de loja de pneus novos, importados e remold em Fortaleza. | HTML · CSS · JavaScript | [Site](https://atilapneus.netlify.app/) · [Código](https://github.com/Magnolima90/Messejana_Pneus) |
-| ✨ **Thaynna Lima** | Site de lash design: extensão de cílios, lábios e sobrancelhas. | HTML · CSS · JavaScript | [Site](https://thaylashdesign.netlify.app/) · [Código](https://github.com/Magnolima90/Thaynna-Lima) |
-| 🧹 **Máximo Limpeza** | Site de serviços de limpeza de caixa d'água em Fortaleza. | HTML · CSS · JavaScript | [Site](https://maximo-limpeza.vercel.app/) · [Código](https://github.com/Magnolima90/maximo-limpeza) |
+| 🚗 **Messejana Pneus** | Site de loja de pneus novos, importados e remold em Fortaleza. | HTML · CSS · JavaScript | [Site](https://messejana-pneus.vercel.app/) · [Código](https://github.com/Magnolima90/Messejana_Pneus) |
+| ✨ **Thaynna Lima** | Site de lash design: extensão de cílios, lábios e sobrancelhas. | HTML · CSS · JavaScript | [Site](https://thaynna-lima.vercel.app/) · [Código](https://github.com/Magnolima90/Thaynna-Lima) |
+| 🧹 **Máximo Limpeza** | Site de serviços de limpeza de caixa d'água em Fortaleza. | HTML · CSS · JavaScript | [Site](https://www.maximolimpeza.com.br/) · [Código](https://github.com/Magnolima90/maximo-limpeza) |
+| 🎂 **D'Gusta Doces** | Site de bolos e doces artesanais em Fortaleza, com pedidos pelo WhatsApp. | HTML · CSS · JavaScript · Vercel | [Site](https://dgustadoces.vercel.app/) |
+| ✨ **Studio Bruna Oliver** | Site de cílios e sobrancelhas em Fortaleza, com agendamento pelo WhatsApp. | HTML · CSS · JavaScript · Vercel | [Site](https://studio-bruna-oliver.vercel.app/) |
 
 <details>
 <summary><b>⚙️ Outros projetos e estudos</b></summary>
@@ -147,7 +149,7 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 | 🐍 | **Automação de processos** | Equipes que perdem tempo com relatórios e tarefas repetitivas. |
 | 🎥 | **Infraestrutura, redes e CFTV** | Projetos de videomonitoramento, conectividade e segurança eletrônica. |
 
-📩 Para orçamentos, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/).
+📩 Para orçamentos, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/magno-lima-moura/).
 
 ---
 
@@ -159,11 +161,10 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 
 **📜 Certificações e capacitações**
 
-- 🛡️ **Fortinet** — NSE 2: Introduction to Next Generation Firewall
-- 🛡️ **Fortinet** — NSE 3: FortiGate Operator *(em andamento)*
+- 🛡️ **Fortinet** — NSE 1, 2 e 3 Certified in Cybersecurity; NSE 1–4 concluídos
 - 🔐 **Google Cybersecurity (Coursera)** — Foundations of Cybersecurity concluído; programa completo *(em andamento)*
-- 🎥 **Dahua** — DHSA, DHSP e Pre-Sales
-- 🔐 **Hackers do Bem** — Nivelamento e Básico em Cibersegurança
+- 🎥 **Dahua** — DHSA (Dahua Technology Security Associate), DHSP e Pre-Sales
+- 🔐 **Hackers do Bem** — Formação em Cibersegurança: Nivelamento e Básico
 - 📊 **Power BI** — Básico
 - 🚁 **ANAC** — Piloto de drone certificado
 
@@ -216,7 +217,7 @@ Projetos feitos para empresas reais: apresentação comercial, gestão e otimiza
 
 **🔐 Fase 4 — Evolução técnica**
 - [ ] Avançar na graduação em Redes de Computadores
-- [ ] Concluir o Fortinet NSE 3 e o programa Google Cybersecurity
+- [ ] Concluir o programa Google Cybersecurity
 - [ ] Laboratórios práticos de redes, firewall e segurança
 - [ ] Documentar arquiteturas de infraestrutura e Edge AI
 - [ ] Projetos de automação e inteligência artificial
@@ -231,7 +232,7 @@ Estou aberto a conexões, oportunidades, parcerias e projetos em **tecnologia, i
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/magno-lima-moura-2e072a1b8/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Vamos%20conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/magno-lima-moura/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Vamos%20conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Magnolima90?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/GitHub-Conheça%20meus%20projetos-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br><br>
